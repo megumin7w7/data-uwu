@@ -1,0 +1,49 @@
+name: Actualizar dashboards
+
+on:
+  schedule:
+    - cron: "17 8 * * *"   # 08:17 UTC = 03:17 en Lima, todos los días
+  workflow_dispatch:        # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write           # necesario para subir los JSON
+
+concurrency:
+  group: actualizar-dashboards
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Instalar dependencias
+        run: pip install pandas==3.0.5 numpy==2.5.3 pymongo==4.20.3
+
+      - name: Comprobar si el repositorio es privado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "REPO_PRIVADO=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" >> "$GITHUB_ENV"
+
+      - name: Generar los JSON
+        env:
+          MONGO_URI: ${{ secrets.MONGO_URI }}
+          EXCLUIR_ELIMINADAS: ${{ vars.EXCLUIR_ELIMINADAS }}
+          INCLUIR_DATOS_PERSONALES: ${{ vars.INCLUIR_DATOS_PERSONALES }}
+        run: python generar_dashboards.py
+
+      - name: Subir los cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard_data.json dashboard_cursos.json
+          git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -m "Actualizar dashboards $(date -u +%F)"
+          git pull --rebase
+          git push
