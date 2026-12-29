@@ -1,24 +1,24 @@
 {
   "meta": {
-    "fecha_generacion": "2026-12-28T19:01:51.006336",
-    "total_ofertas": 1684,
+    "fecha_generacion": "2026-12-29T16:32:54.295597",
+    "total_ofertas": 1685,
     "total_postulaciones": 627,
     "nota": "Ofertas capturadas = catálogo completo (incluye scraping externo). Postulaciones reales = aplicaciones registradas en la plataforma."
   },
   "kpis": {
-    "total_ofertas": 1684,
-    "ofertas_abiertas": 9,
+    "total_ofertas": 1685,
+    "ofertas_abiertas": 10,
     "ofertas_cerradas": 1675,
     "ofertas_internas": 66,
-    "ofertas_externas": 1618,
+    "ofertas_externas": 1619,
     "total_postulaciones": 627,
     "ofertas_con_herramientas": 795,
     "universo_ofertas": {
-      "total": 1684,
-      "abiertas": 9,
+      "total": 1685,
+      "abiertas": 10,
       "cerradas": 1675,
       "internas": 66,
-      "externas": 1618,
+      "externas": 1619,
       "con_herramientas": 795
     },
     "universo_postulaciones": {
@@ -35,7 +35,7 @@
     "por_modalidad": [
       {
         "valor": "Presencial",
-        "count": 1449
+        "count": 1450
       },
       {
         "valor": "Híbrido",
@@ -61,7 +61,7 @@
       },
       {
         "valor": "Recursos Humanos",
-        "count": 129
+        "count": 130
       },
       {
         "valor": "Tecnología y Sistemas",
@@ -91,7 +91,7 @@
     "por_region": [
       {
         "valor": "Lima",
-        "count": 807
+        "count": 808
       },
       {
         "valor": "Arequipa",
@@ -133,7 +133,7 @@
     "por_tipo": [
       {
         "valor": "Externa",
-        "count": 1618
+        "count": 1619
       },
       {
         "valor": "Interna",
@@ -237,7 +237,7 @@
       },
       {
         "mes": "2026-12",
-        "count": 8
+        "count": 9
       }
     ],
     "postulaciones_por_modalidad": [
@@ -483,7 +483,7 @@
       },
       {
         "valor": "Power Bi",
-        "count": 316
+        "count": 317
       },
       {
         "valor": "Adaptabilidad Al Cambio",
@@ -523,7 +523,7 @@
       },
       {
         "valor": "Adaptabilidad",
-        "count": 151
+        "count": 152
       },
       {
         "valor": "Word",
@@ -587,7 +587,7 @@
       },
       {
         "valor": "Universidad Nacional Mayor de San Marcos",
-        "count": 97
+        "count": 98
       },
       {
         "valor": "Universidad Tecnológica del Perú",
@@ -20864,6 +20864,18 @@
         "region": "Lima",
         "estado": "OPEN",
         "fecha_creacion": "2026-12-11",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b33b0777f3c10b9ab47dcff",
+        "empresa": "PUCP",
+        "puesto": "Practicante Preprofesional de Internacionalización",
+        "area": "Recursos Humanos",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-29",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
       }
