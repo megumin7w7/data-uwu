@@ -1,24 +1,24 @@
 {
   "meta": {
-    "fecha_generacion": "2026-12-29T16:32:54.295597",
-    "total_ofertas": 1685,
+    "fecha_generacion": "2026-12-30T16:06:38.245900",
+    "total_ofertas": 1695,
     "total_postulaciones": 627,
     "nota": "Ofertas capturadas = catálogo completo (incluye scraping externo). Postulaciones reales = aplicaciones registradas en la plataforma."
   },
   "kpis": {
-    "total_ofertas": 1685,
-    "ofertas_abiertas": 10,
-    "ofertas_cerradas": 1675,
+    "total_ofertas": 1695,
+    "ofertas_abiertas": 19,
+    "ofertas_cerradas": 1676,
     "ofertas_internas": 66,
-    "ofertas_externas": 1619,
+    "ofertas_externas": 1629,
     "total_postulaciones": 627,
     "ofertas_con_herramientas": 795,
     "universo_ofertas": {
-      "total": 1685,
-      "abiertas": 10,
-      "cerradas": 1675,
+      "total": 1695,
+      "abiertas": 19,
+      "cerradas": 1676,
       "internas": 66,
-      "externas": 1619,
+      "externas": 1629,
       "con_herramientas": 795
     },
     "universo_postulaciones": {
@@ -35,7 +35,7 @@
     "por_modalidad": [
       {
         "valor": "Presencial",
-        "count": 1450
+        "count": 1460
       },
       {
         "valor": "Híbrido",
@@ -49,7 +49,7 @@
     "por_area": [
       {
         "valor": "Administración y Finanzas",
-        "count": 499
+        "count": 502
       },
       {
         "valor": "Marketing y Comunicación",
@@ -57,7 +57,7 @@
       },
       {
         "valor": "Comercial y Ventas",
-        "count": 370
+        "count": 375
       },
       {
         "valor": "Recursos Humanos",
@@ -65,7 +65,7 @@
       },
       {
         "valor": "Tecnología y Sistemas",
-        "count": 115
+        "count": 116
       },
       {
         "valor": "Mantenimiento y Producción",
@@ -73,7 +73,7 @@
       },
       {
         "valor": "Otros",
-        "count": 30
+        "count": 31
       },
       {
         "valor": "Logística y Transporte",
@@ -91,7 +91,7 @@
     "por_region": [
       {
         "valor": "Lima",
-        "count": 808
+        "count": 818
       },
       {
         "valor": "Arequipa",
@@ -133,7 +133,7 @@
     "por_tipo": [
       {
         "valor": "Externa",
-        "count": 1619
+        "count": 1629
       },
       {
         "valor": "Interna",
@@ -237,7 +237,7 @@
       },
       {
         "mes": "2026-12",
-        "count": 9
+        "count": 19
       }
     ],
     "postulaciones_por_modalidad": [
@@ -20874,8 +20874,128 @@
         "area": "Recursos Humanos",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-29",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34f5f01740fb41595d0632",
+        "empresa": "Manpower Perú",
+        "puesto": "Analista de Mejora Continua y Transformación de Procesos",
+        "area": "Administración y Finanzas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34f6891740fb41595d065c",
+        "empresa": "Prosegur",
+        "puesto": "Analista de Automatizaciones Jr.",
+        "area": "Tecnología y Sistemas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34f7171740fb41595d0694",
+        "empresa": "SMU Perú",
+        "puesto": "ANALISTA JR. DE TRANSFORMACIÓN DE PROCESOS",
+        "area": "Comercial y Ventas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34f7ae1740fb41595d06c7",
+        "empresa": "Canvia",
+        "puesto": "Analista Comercial Jr. (Planning)",
+        "area": "Comercial y Ventas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34f8341740fb41595d06f3",
+        "empresa": "CMC",
+        "puesto": "Asistente administrativo - Construcción",
+        "area": "Administración y Finanzas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34f92d1740fb41595d0721",
+        "empresa": "San Martin Contratistas Generales",
+        "puesto": "Trainee de Administración",
+        "area": "Administración y Finanzas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34f9f11740fb41595d0756",
+        "empresa": "Sip",
+        "puesto": "Asesor de Contact Center",
+        "area": "Otros",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34fa9d1740fb41595d078b",
+        "empresa": "GRUPO BLMG S.A.C",
+        "puesto": "Asesores Comerciales",
+        "area": "Comercial y Ventas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b34fb2d1740fb41595d07c0",
+        "empresa": "JT Contacto y Negocios",
+        "puesto": "Ejecutivos de Ventas",
+        "area": "Comercial y Ventas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
+        "n_herramientas": 0,
+        "tipo_oferta": "Externa"
+      },
+      {
+        "id": "6b350a751740fb41595d085b",
+        "empresa": "Apparka",
+        "puesto": "Asistente de Procesos y Automatización (Contabilidad)",
+        "area": "Comercial y Ventas",
+        "modalidad": "Presencial",
+        "region": "Lima",
+        "estado": "OPEN",
+        "fecha_creacion": "2026-12-30",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
       }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fecha_generacion": "2026-12-29T16:32:56.111984",
+    "fecha_generacion": "2026-12-30T16:06:39.949698",
     "total_skills": 83,
     "total_cursos": 10,
     "nota": "Score = gap_pos × (1 − cobertura) × log(1 + demanda). Excluye 'table stakes' (ofimática universal, soft skills transversales, rasgos de personalidad). Mide urgencia de crear curso: alta demanda, baja oferta de talento, sin curso existente."
@@ -31,7 +31,7 @@
       },
       "idioma": {
         "skills": 5,
-        "gap_promedio": -0.0631,
+        "gap_promedio": -0.0634,
         "con_gap": 0,
         "con_curso": 0
       }
@@ -39,7 +39,7 @@
     "areas_ofertas": [
       {
         "valor": "Administración y Finanzas",
-        "count": 499
+        "count": 502
       },
       {
         "valor": "Marketing y Comunicación",
@@ -47,7 +47,7 @@
       },
       {
         "valor": "Comercial y Ventas",
-        "count": 370
+        "count": 375
       },
       {
         "valor": "Recursos Humanos",
@@ -55,7 +55,7 @@
       },
       {
         "valor": "Tecnología y Sistemas",
-        "count": 115
+        "count": 116
       },
       {
         "valor": "Mantenimiento y Producción",
@@ -63,7 +63,7 @@
       },
       {
         "valor": "Otros",
-        "count": 30
+        "count": 31
       },
       {
         "valor": "Logística y Transporte",
@@ -1782,8 +1782,8 @@
         "skill": "Inglés",
         "tipo": "idioma",
         "demanda": 332,
-        "oferta": 241,
-        "gap": -0.03059506813954832,
+        "oferta": 242,
+        "gap": -0.032107927443633055,
         "score": 0.0,
         "cobertura": 0
       },
@@ -2260,11 +2260,11 @@
       "skill": "Inglés",
       "tipo": "idioma",
       "demanda": 332,
-      "oferta": 241,
+      "oferta": 242,
       "n_ofertas": 180,
       "demanda_norm": 0.33400402414486924,
-      "oferta_norm": 0.36459909228441756,
-      "gap": -0.03059506813954832,
+      "oferta_norm": 0.3661119515885023,
+      "gap": -0.032107927443633055,
       "gap_pos": 0.0,
       "cobertura": 0,
       "score": 0.0,
