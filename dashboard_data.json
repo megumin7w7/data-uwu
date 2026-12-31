@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fecha_generacion": "2026-12-30T16:06:38.245900",
+    "fecha_generacion": "2026-12-31T16:25:43.163647",
     "total_ofertas": 1695,
     "total_postulaciones": 627,
     "nota": "Ofertas capturadas = catálogo completo (incluye scraping externo). Postulaciones reales = aplicaciones registradas en la plataforma."
@@ -561,7 +561,7 @@
       },
       {
         "valor": "Ingeniería de Sistemas",
-        "count": 30
+        "count": 31
       },
       {
         "valor": "Administración de Negocios Internacionales",
@@ -603,7 +603,7 @@
       },
       {
         "valor": "TECSUP",
-        "count": 48
+        "count": 50
       },
       {
         "valor": "Pontificia Universidad Católica del Perú",
