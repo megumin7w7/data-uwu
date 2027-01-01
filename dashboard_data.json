@@ -1,22 +1,22 @@
 {
   "meta": {
-    "fecha_generacion": "2026-12-31T16:25:43.163647",
+    "fecha_generacion": "2027-01-01T16:42:34.677917",
     "total_ofertas": 1695,
     "total_postulaciones": 627,
     "nota": "Ofertas capturadas = catálogo completo (incluye scraping externo). Postulaciones reales = aplicaciones registradas en la plataforma."
   },
   "kpis": {
     "total_ofertas": 1695,
-    "ofertas_abiertas": 19,
-    "ofertas_cerradas": 1676,
+    "ofertas_abiertas": 10,
+    "ofertas_cerradas": 1685,
     "ofertas_internas": 66,
     "ofertas_externas": 1629,
     "total_postulaciones": 627,
     "ofertas_con_herramientas": 795,
     "universo_ofertas": {
       "total": 1695,
-      "abiertas": 19,
-      "cerradas": 1676,
+      "abiertas": 10,
+      "cerradas": 1685,
       "internas": 66,
       "externas": 1629,
       "con_herramientas": 795
@@ -479,7 +479,7 @@
       },
       {
         "valor": "Compromiso",
-        "count": 396
+        "count": 397
       },
       {
         "valor": "Power Bi",
@@ -495,7 +495,7 @@
       },
       {
         "valor": "Liderazgo",
-        "count": 270
+        "count": 271
       },
       {
         "valor": "Ética",
@@ -511,7 +511,7 @@
       },
       {
         "valor": "Canva",
-        "count": 166
+        "count": 167
       },
       {
         "valor": "Comunicación Efectiva",
@@ -20754,7 +20754,7 @@
         "area": "Tecnología y Sistemas",
         "modalidad": "Híbrido",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-11-18",
         "n_herramientas": 0,
         "tipo_oferta": "Interna"
@@ -20778,7 +20778,7 @@
         "area": "Recursos Humanos",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
@@ -20790,7 +20790,7 @@
         "area": "Recursos Humanos",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
@@ -20802,7 +20802,7 @@
         "area": "Marketing y Comunicación",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
@@ -20814,7 +20814,7 @@
         "area": "Marketing y Comunicación",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
@@ -20826,7 +20826,7 @@
         "area": "Marketing y Comunicación",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
@@ -20838,7 +20838,7 @@
         "area": "Administración y Finanzas",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
@@ -20850,7 +20850,7 @@
         "area": "Comercial y Ventas",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
@@ -20862,7 +20862,7 @@
         "area": "Comercial y Ventas",
         "modalidad": "Presencial",
         "region": "Lima",
-        "estado": "OPEN",
+        "estado": "CLOSED",
         "fecha_creacion": "2026-12-11",
         "n_herramientas": 0,
         "tipo_oferta": "Externa"
