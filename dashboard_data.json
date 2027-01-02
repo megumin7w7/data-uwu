@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fecha_generacion": "2027-01-01T16:42:34.677917",
+    "fecha_generacion": "2027-01-02T15:20:54.484087",
     "total_ofertas": 1695,
     "total_postulaciones": 627,
     "nota": "Ofertas capturadas = catálogo completo (incluye scraping externo). Postulaciones reales = aplicaciones registradas en la plataforma."
@@ -479,7 +479,7 @@
       },
       {
         "valor": "Compromiso",
-        "count": 397
+        "count": 398
       },
       {
         "valor": "Power Bi",
@@ -499,7 +499,7 @@
       },
       {
         "valor": "Ética",
-        "count": 260
+        "count": 261
       },
       {
         "valor": "Office",
